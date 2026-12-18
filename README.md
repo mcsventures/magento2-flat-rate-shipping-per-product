@@ -5,7 +5,7 @@ Flat Rate Shipping Per Product adds a shipping method to Magento 2 that charges 
 This repository holds the documentation and screenshots only. The extension is a commercial product from M-Connect Media and its code is not published here.
 
 - Product page: https://www.mconnectmedia.com/flat-rate-shipping-per-product-magento2.html
-- User guide blog post: (link added when the post is published)
+- User guide blog post: https://www.mconnectmedia.com/blog/magento-2-flat-rate-shipping-per-product/
 - Package name: `mconnectsolutions/customflatrate`
 - Module name: `Mconnect_Customflatrate`
 - Current version: 2.5.0
