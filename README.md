@@ -203,6 +203,15 @@ bin/magento cache:flush
 
 The Flat Rate product attribute (`shipping_rate`) and the rates saved on your products stay in the catalog, so they are back if you install the extension again. The settings stay in the `core_config_data` table under paths that start with `carriers/mconnectcustomflatrate/`.
 
+## Our other shipping extensions
+
+If this one doesn't fit how you charge for shipping, look at the documentation of the other two:
+
+- [Flat Rate Shipping per Country](https://github.com/mcsventures/magento2-flat-rate-shipping-per-country): a rate for each product that can be different in each country
+- [Advance Matrix Rate Shipping](https://github.com/mcsventures/magento2-matrix-rate-shipping): rates from a CSV file, by destination and by weight, price or number of items
+
+A free one that goes with them is [Group Minimum Order](https://github.com/mcsventures/magento2-group-minimum-order), for stores that don't want to ship very small orders to some customer groups.
+
 ## Support
 
 Email info@mconnectsolutions.com with your Magento version, PHP version, the extension version and the steps that lead to the problem. Screenshots help.
