@@ -8,7 +8,7 @@ This repository holds the documentation and screenshots only. The extension is a
 - User guide blog post: https://www.mconnectmedia.com/blog/magento-2-flat-rate-shipping-per-product/
 - Package name: `mconnectsolutions/customflatrate`
 - Module name: `Mconnect_Customflatrate`
-- Current version: 2.5.0
+- Current version: 2.5.1
 
 ![Flat Rate Per Product in the cart shipping estimate](docs/05-cart-estimate.png)
 
@@ -83,7 +83,7 @@ The answer should be "Module is enabled".
 
 Older releases were copied into `app/code/Mconnect/Customflatrate`. For a zip upgrade, replace that folder with the new files. For a Marketplace install, remove that folder before you run `composer require`. The Flat Rate attribute and the rates saved on your products stay as they are.
 
-Version 2.5.0 has no license key fields, and the old Licence Key and Serial Key values in the database are ignored. A saved "Show Method if Not Applicable" value is moved to the new setting during `setup:upgrade`.
+There are no license key fields since version 2.5.0, and the old Licence Key and Serial Key values in the database are ignored. A saved "Show Method if Not Applicable" value is moved to the new setting during `setup:upgrade`.
 
 Older zip releases also copied files to `lib/internal/Mconnect`. Other older M-Connect Media extensions may use the same folder, so leave it in place unless you know that no other extension from us is installed from a zip.
 
@@ -95,7 +95,7 @@ Go to **Stores > Configuration > Sales > Shipping Methods** and open **M-Connect
 
 | Setting | Default | What it does |
 |---|---|---|
-| Enabled | Yes | Turns the shipping method on or off. Set your product rates before the store takes orders, or switch it off until you are ready. |
+| Enabled | No | Turns the shipping method on or off. It is off after a new installation: set your product rates first, then switch it on. Stores that update keep their setting. |
 | Title | Flat Rate Per Product | Carrier name shown at checkout and on the order. |
 | Method Name | Standard | Method name shown next to the title. Keep Title and Method Name different from the Magento Flat Rate method ("Flat Rate" / "Fixed") so customers can tell them apart. |
 | Type | Per Product | Per Product: sum of the product rates. Per Order: one rate for the whole order. |
